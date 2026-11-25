@@ -1,0 +1,7 @@
+
+[project]
+name = "portfolio-trade-checker"
+version = "0.1.0"
+description = "Portfolio Trade Order Compliance and Execution Checker"
+requires-python = ">=3.10"
+dependencies = []

@@ -1,0 +1,102 @@
+
+{
+    "POR001": {
+        "cash_balance": "20000",
+        "restricted_securities": ["XYZCORP"],
+        "max_position_pct": "0.30",
+        "current_holdings": [
+            {
+                "security_id": "AAPL",
+                "quantity": "50",
+                "market_price": "140"
+            },
+            {
+                "security_id": "TCS",
+                "quantity": "50",
+                "market_price": "300"
+            },
+            {
+                "security_id": "INFY",
+                "quantity": "20",
+                "market_price": "1450"
+            }
+        ]
+    },
+
+    "POR002": {
+        "cash_balance": "25000",
+        "restricted_securities": [],
+        "max_position_pct": "0.35",
+        "current_holdings": [
+            {
+                "security_id": "GOOGL",
+                "quantity": "10",
+                "market_price": "1900"
+            }
+        ]
+    },
+
+    "POR003": {
+        "cash_balance": "50000",
+        "restricted_securities": ["BADCO"],
+        "max_position_pct": "0.40",
+        "current_holdings": [
+            {
+                "security_id": "TCS",
+                "quantity": "10",
+                "market_price": "290"
+            },
+            {
+                "security_id": "INFY",
+                "quantity": "10",
+                "market_price": "1450"
+            },
+            {
+                "security_id": "RELIANCE",
+                "quantity": "30",
+                "market_price": "2350"
+            }
+        ]
+    },
+
+    "POR004": {
+        "cash_balance": "30000",
+        "restricted_securities": [],
+        "max_position_pct": "0.25",
+        "current_holdings": [
+            {
+                "security_id": "GOOGL",
+                "quantity": "5",
+                "market_price": "1950"
+            },
+            {
+                "security_id": "AAPL",
+                "quantity": "20",
+                "market_price": "145"
+            }
+        ]
+    },
+
+    "POR005": {
+        "cash_balance": "10000",
+        "restricted_securities": [],
+        "max_position_pct": "0.20",
+        "current_holdings": [
+            {
+                "security_id": "PENNY1",
+                "quantity": "10",
+                "market_price": "9"
+            },
+            {
+                "security_id": "AAPL",
+                "quantity": "10",
+                "market_price": "145"
+            },
+            {
+                "security_id": "TCS",
+                "quantity": "10",
+                "market_price": "250"
+            }
+        ]
+    }
+}
